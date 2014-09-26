@@ -1,6 +1,7 @@
 * Git clone from the repository
 
 `
+
 git clone https://github.com/bitsuperlab/bitshares_play.git
 
 git checkout play
@@ -8,6 +9,7 @@ git checkout play
 git submodule init
 
 git submodule update
+
 `
 
 * Compile the binary from source according to the instructions
