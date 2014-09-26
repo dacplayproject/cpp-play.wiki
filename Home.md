@@ -1,6 +1,8 @@
-Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical information pertaining to development and usage of the BitShares Toolkit. All other BitShares information belongs in the [BitShares Community Wiki](http://wiki.bitshares.org/index.php/Main_Page).**
+Welcome to the BitShares Play wiki! 
 
-### Testing
+**This wiki should contain only technical information pertaining to development and usage of the BitShares Toolkit. All other BitShares information belongs in the [BitShares Community Wiki](http://wiki.bitshares.org/index.php/Main_Page).**
+
+### TestNet
 
 * [[Guide of internal testnet for CLI users]]
 
