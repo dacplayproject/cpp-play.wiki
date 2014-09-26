@@ -2,8 +2,11 @@
 
 `
 git clone https://github.com/bitsuperlab/bitshares_play.git
+
 git checkout play
+
 git submodule init
+
 git submodule update
 `
 
