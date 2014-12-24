@@ -6,6 +6,10 @@ Welcome to the BitShares Play wiki!
 
 * [[Guide of internal testnet for CLI users]]
 
+### Testing
+
+* [BDD Test](https://github.com/bitsuperlab/bitshares_play/wiki/BDD-Tests)
+
 ### Development
 * [[Version Control]]
 * [Coding Conventions](https://github.com/BitShares/bitshares_toolkit/blob/master/CODING_STANDARDS.md)
