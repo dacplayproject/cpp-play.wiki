@@ -2,6 +2,8 @@
 
 using following micro to mark the hard fork:
 
-+#ifndef WIN32
-+#warning [HARDFORK] Sanity check
-+#endif
+```
+#ifndef WIN32
+#warning [HARDFORK] Sanity check
+#endif
+```
