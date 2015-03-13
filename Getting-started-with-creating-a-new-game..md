@@ -14,3 +14,5 @@ And get the url value of this rule: "http://www.dacsunlimited.com/games/dice_rul
 4. When others scan the create new rule operation, they will download the script from url automatically and verify the hash.
 
 5. Using the rule name or rule id to create the game.
+
+6. Waiting for delegate to vote for the script hash.
